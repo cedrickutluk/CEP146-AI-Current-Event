@@ -1,10 +1,13 @@
 # Project Issues
 
-24 real Issues have been created on GitHub. All remain open while their work or review is incomplete. Task ownership is proposed until Sebastian confirms the plan.
+
+24 real Issues track this project. Sebastian confirmed the topic and task split on December 9, 2026 in Discussion #25. Setup Issue #1 is complete; other Issues stay open until their own completion evidence exists. See GitHub for current task status.
+
 
 [Topic and responsibility agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25) · [Presentation question](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26)
 
-| Issue | Task | Proposed owner |
+
+| Issue | Task | Owner |
 | --- | --- | --- |
 | [#1](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/1) | Confirm project topic and team | Both |
 | [#2](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/2) | Collect sources for the November 2026 AI education event | Wumaier |
@@ -31,14 +34,19 @@
 | [#23](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/23) | Respond to another group's discussion question | Both |
 | [#24](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/24) | Perform the final rubric check and submit the repository | Wumaier |
 
+
 ## Assignments
-Wumaier-owned and shared Issues are assigned to @cedrickutluk. Sebastian-only Issues name @sebgonama-a11y in the description and can be assigned to his account after he accepts the invitation. Add both accounts to shared Issues after agreement.
+Wumaier-owned and shared Issues are assigned to @cedrickutluk. Sebastian-owned and shared Issues are now assigned to @sebgonama-a11y: #1, #3, #4, #5, #7, #9, #10, #12, #16, #18, #20, #21, #22 and #23. Both accounts remain assigned to shared tasks.
+
 
 ## Completion
 Link real files, reviews, recordings or evaluations in each Issue. Keep it open if its checklist is incomplete. Creating an Issue or a template is not evidence that the task itself is finished.
 
+
 ## Rubric
 A: Content and Presentation. B: GitHub Collaboration. C: AI Evaluation Setup. D: AI Grading Reflection. E: AI Research Reflection. These are the five equal final grading categories; the AI evaluation reference rubric separately uses four categories of 25 points each.
 
+
 ## Next review
-Sebastian needs to accept the invitation, confirm or revise the topic/split in Discussion #25, and review the draft PR. Both members will contribute from their own accounts.
+Sebastian has accepted, agreed to the split, selected Gemini and posted a detailed review comment on PR #27. His three commits on sebastian/contributions add source/impact notes, revise slides 4–6 in the script and add a Gemini prompt. He still needs to open a PR into wumaier/project-draft so the changes can be reviewed and integrated. Both members will rehearse and record; the final video and actual AI evaluations remain pending.
+
