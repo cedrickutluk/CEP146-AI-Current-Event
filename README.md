@@ -14,7 +14,7 @@ CEP146 AI Current Event Project
 ## Current status
 Working draft. Sebastian accepted the invitation and confirmed the topic, responsibilities and Gemini as the second AI model on December 9, 2026. [Team agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25#discussioncomment-20269640).
 
-He has posted a [source/script/slide-outline review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954) and made three commits on [sebastian/contributions](https://github.com/cedrickutluk/CEP146-AI-Current-Event/compare/wumaier/project-draft...sebastian/contributions). Those changes still need a separate PR into wumaier/project-draft. The presentation has not been recorded or submitted.
+He has posted a [source/script/slide-outline review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954) and made three commits on [sebastian/contributions](https://github.com/cedrickutluk/CEP146-AI-Current-Event/compare/wumaier/project-draft...sebastian/contributions). Those changes are now in [PR #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) targeting wumaier/project-draft. A [review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28#pullrequestreview-6271172147) was submitted on December 9, 2026 with two small edits to the Slide 4 wording and Gemini scoring instructions. The contribution PR remains open and has not been merged. The presentation has not been recorded or submitted.
 
 
 - [24 project Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues)
