@@ -29,3 +29,7 @@ Most sources belong to the same event and are not independent replications. We c
 ChatGPT helped choose the topic, find the source pages and prepare the script and slides.
 Specific correction during preparation: the report's release date and the research period are different. The report appeared in November, while the research took place earlier. We kept the release date separate from data collection.
 Do not report that AI made this error unless it actually did. This was a verification step, not an observed hallucination.
+
+## Independent Verification & Social Impact Review (Sebastian Gonzalez)
+- **Fact & Scope Check (#3):** Independently verified the November 11, 2026 OfS/Advance HE publication date, the qualitative scope (over 300 students and staff in England), and the November 30, 2026 UK Parliament follow-up (HL5412). Confirmed the presentation treats these sources as institutional evidence rather than legislation, an AI ban, or Seneca policy.
+- **Impact on Programming Students & Employment (#4):** Connected the findings to entry-level programming workflows: relying on AI to generate complete solutions without understanding logic weakens debugging skills needed in closed-book exams and technical interviews. Framed our short code-explanation check and disclosure guidelines strictly as team proposals.
