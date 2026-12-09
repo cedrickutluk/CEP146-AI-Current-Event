@@ -16,14 +16,14 @@ On November eleventh, twenty twenty-six, the Office for Students and Advance HE 
 
 The report describes useful study support, but also warns about replacing the thinking needed to learn. Here is our programming example. Asking AI to explain a loop could help. After that, the student should write a different loop alone. Copying a finished solution without understanding it could leave the same student stuck in a test or interview.
 
-## Slide 4 — Sebastian — 1:20–1:50
+### Slide 4 — Sebastian — 1:20–1:50
 
-The report also says AI detection tools do not reliably identify AI use. A detector result alone should not settle whether a student cheated. The report discusses supervised assessments as one way to check learning. For programming, our suggestion is a short code explanation or a small change completed in class. This is our proposal, not a claim about Seneca policy.
+The report also notes that AI detection tools cannot reliably prove whether a student used AI. Instead, it highlights supervised assessments as a better way to verify real learning. For a programming course, our team proposes a quick live code explanation or a small in-class modification—keeping in mind this is our own suggestion, not a Seneca policy.
 
-## Slide 5 — Sebastian — 1:50–2:25
+### Slide 5 — Sebastian — 1:50–2:25
 
-We think colleges should explain which uses of AI are allowed for each task. Students should check AI answers and disclose help when required. Teachers could combine permitted AI activities with opportunities to show individual understanding. This matters beyond grades. Future employers need people who can explain their decisions and find mistakes. AI can assist, but students still need skills they can use independently.
+We believe colleges should clearly state which AI uses are allowed for each task, while students verify AI outputs and disclose permitted help. Combining responsible AI support with independent skill checks prepares us beyond grades, since future employers expect developers to explain their logic and fix bugs on their own.
 
-## Slide 6 — Sebastian — 2:25–2:45
+### Slide 6 — Sebastian — 2:25–2:45
 
-Our main point is that colleges need evidence of what students understand, while helping them learn to use AI responsibly. Here is our discussion question: If AI is allowed in an assignment, what should a student demonstrate independently to earn the grade?
+Ultimately, colleges need reliable evidence of what students actually understand while helping them use AI responsibly. That leads to our final discussion question: If AI is allowed in an assignment, what should a student demonstrate independently to earn the grade?
