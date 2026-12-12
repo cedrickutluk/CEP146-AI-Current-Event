@@ -17,7 +17,7 @@ Before scoring, state explicitly what you were able to inspect (for example, whe
 4. **Reflection Quality (/25):** Summarizes and compares both AI evaluations; gives an honest, well-reasoned opinion on whether the suggested grades are fair; includes specific real examples of how AI helped and where AI fell short during research.
 
 ### Required Output Format
-1. Provide a Markdown table with **Category**, **Suggested Score (/25)**, **Specific Evidence Cited**, and **Access Limitations**, followed by a **Total Score (/100)**.
+1. Provide a Markdown table with **Category**, **Suggested Score (/25)**, **Specific Evidence Cited**, and **Access Limitations**. If a category cannot be assessed from the available evidence, mark it **Not assessed**. Give a **Total Score (/100)** only when all four categories can be assessed. Otherwise explain the missing evidence and do not calculate an overall total.
 2. List **3 specific strengths** grounded in our actual files/presentation.
 3. List **3 specific, actionable improvements**.
 4. Keep this 100-point reference rubric separate from the instructor's 5-category (10%) final course rubric.
