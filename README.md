@@ -12,12 +12,13 @@ CEP146 AI Current Event Project
 
 
 ## Current status
-Working draft. Sebastian accepted the invitation and confirmed the topic, responsibilities and Gemini as the second AI model on December 9, 2026. [Team agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25#discussioncomment-20269640).
+Working draft. Sebastian accepted the invitation and confirmed the topic, responsibilities and Gemini on December 9, 2026. [Team agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25#discussioncomment-20269640).
 
-He has posted a [source/script/slide-outline review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954) and made three commits on [sebastian/contributions](https://github.com/cedrickutluk/CEP146-AI-Current-Event/compare/wumaier/project-draft...sebastian/contributions). Those changes are now in [PR #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) targeting wumaier/project-draft. A [review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28#pullrequestreview-6271172147) was submitted on December 9, 2026 with two small edits to the Slide 4 wording and Gemini scoring instructions. The contribution PR remains open and has not been merged. The presentation has not been recorded or submitted.
+Sebastian's source review, speaking refinements and Gemini prompt are integrated through [merged PR #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28), together with the follow-up review corrections. His three original commits are preserved. The final project remains in draft PR #27.
 
-The six-slide [PowerPoint file](presentation-materials/CEP146_AI_College_Learning.pptx) was prepared and added on December 12, 2026. Wumaier presents slides 1–3 and Sebastian presents slides 4–6. Speaker notes include the script, source URLs and estimated timing. Team slide review and measured rehearsal remain pending.
+Source collection, fact review, impact analysis, the agreed outline and slide preparation are complete (#1, #2, #3, #4, #5 and #8). The six-slide [PowerPoint](presentation-materials/CEP146_AI_College_Learning.pptx) includes the presenter notes and sources.
 
+**Next: record the two real speaking segments.** Wumaier covers slides 1–3; Sebastian covers slides 4–6. They can be recorded separately. Check the actual combined duration under #10 before public upload. Independent review of the actual PPTX (#9), recording, real AI evaluations, final reflection, peer response and submission remain pending.
 
 - [24 project Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues)
 - [Agreed topic and responsibilities](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25)
@@ -43,7 +44,7 @@ A November 11, 2026 report from the Office for Students and Advance HE examines 
 Public YouTube URL: to be added after recording.
 
 
-Required final duration: 2:30–3:00. Both team members must appear and speak using their real voices. The script's timing labels are estimates until we rehearse.
+Required final duration: 2:30–3:00. Both team members must appear and speak using their real voices. The script's timing labels are estimates until the combined recording is measured.
 
 
 ## Discussion question
@@ -61,7 +62,8 @@ Required final duration: 2:30–3:00. Both team members must appear and speak us
 - [Slide outline](presentation-materials/slides.md)
 - [PowerPoint presentation](presentation-materials/CEP146_AI_College_Learning.pptx) — six editable slides with complete speaker notes and source links.
 - [Editable presentation](https://chatgpt.com/space/page_173a8fc0801c81919e1d05fdd680d517)
-- [AI evaluation prompt draft](ai-evaluation/prompt-draft.md)
+- [ChatGPT evaluation prompt — video URL pending](ai-evaluation/prompt-draft.md)
+- [Gemini evaluation prompt — video URL pending](ai-evaluation/prompt-gemini.md)
 - [First AI evaluation — not run](ai-evaluation/ai-model-1.md)
 - [Second AI evaluation — not run](ai-evaluation/ai-model-2.md)
 - [Reflection — draft structure](reflection.md)
@@ -73,5 +75,5 @@ ChatGPT assisted with topic research, wording, script preparation, presentation 
 
 
 ## Before submission
-Review and integrate the contribution branch, rehearse and record, add the public video, run both AI evaluations, finish A1–A5 and B1–B4 in the reflection, and record genuine teamwork and a relevant peer reply on GitHub. Close Issues only when their completion evidence exists.
+Review both recorded segments and the combined 2:30–3:00 video, add the public video URL, run both actual AI evaluations, finish A1–A5 and B1–B4 in the reflection, and record the independent slide review and a relevant peer reply on GitHub. Keep PR #27 as a draft until the final deliverables are ready. Close Issues only when their completion evidence exists.
 
