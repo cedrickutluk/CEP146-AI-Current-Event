@@ -16,6 +16,8 @@ Working draft. Sebastian accepted the invitation and confirmed the topic, respon
 
 He has posted a [source/script/slide-outline review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954) and made three commits on [sebastian/contributions](https://github.com/cedrickutluk/CEP146-AI-Current-Event/compare/wumaier/project-draft...sebastian/contributions). Those changes are now in [PR #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) targeting wumaier/project-draft. A [review](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28#pullrequestreview-6271172147) was submitted on December 9, 2026 with two small edits to the Slide 4 wording and Gemini scoring instructions. The contribution PR remains open and has not been merged. The presentation has not been recorded or submitted.
 
+The six-slide [PowerPoint file](presentation-materials/CEP146_AI_College_Learning.pptx) was prepared and added on December 12, 2026. Wumaier presents slides 1–3 and Sebastian presents slides 4–6. Speaker notes include the script, source URLs and estimated timing. Team slide review and measured rehearsal remain pending.
+
 
 - [24 project Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues)
 - [Agreed topic and responsibilities](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25)
@@ -57,7 +59,8 @@ Required final duration: 2:30–3:00. Both team members must appear and speak us
 - [Work plan](research-notes/collaboration-plan.md)
 - [Video script](presentation-materials/script.md)
 - [Slide outline](presentation-materials/slides.md)
-- [Editable presentation](https://chatgpt.com/space/page_173a8fc0801c81919e1d05fdd680d517) — the PPTX still needs to be added to this repository.
+- [PowerPoint presentation](presentation-materials/CEP146_AI_College_Learning.pptx) — six editable slides with complete speaker notes and source links.
+- [Editable presentation](https://chatgpt.com/space/page_173a8fc0801c81919e1d05fdd680d517)
 - [AI evaluation prompt draft](ai-evaluation/prompt-draft.md)
 - [First AI evaluation — not run](ai-evaluation/ai-model-1.md)
 - [Second AI evaluation — not run](ai-evaluation/ai-model-2.md)
@@ -70,5 +73,5 @@ ChatGPT assisted with topic research, wording, script preparation, presentation 
 
 
 ## Before submission
-Review and integrate the contribution branch, rehearse and record, add the public video and actual slide file, run both AI evaluations, finish A1–A5 and B1–B4 in the reflection, and record genuine teamwork and a relevant peer reply on GitHub. Close Issues only when their completion evidence exists.
+Review and integrate the contribution branch, rehearse and record, add the public video, run both AI evaluations, finish A1–A5 and B1–B4 in the reflection, and record genuine teamwork and a relevant peer reply on GitHub. Close Issues only when their completion evidence exists.
 
