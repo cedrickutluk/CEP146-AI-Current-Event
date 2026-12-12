@@ -5,9 +5,13 @@ You are acting as a college computer science instructor evaluating a student gro
 Please review our finished project using the links and the four-category AI reference rubric below. Note that this is an AI feedback exercise and not an official instructor grade.
 
 - **GitHub Repository:** https://github.com/cedrickutluk/CEP146-AI-Current-Event
+- **Working branch:** https://github.com/cedrickutluk/CEP146-AI-Current-Event/tree/wumaier/project-draft
 - **Public YouTube Video:** 
 
+Preparation status: add the actual public video URL before running. Use the same project snapshot and video as ChatGPT. Save the exact full prompt and complete unedited Gemini response in ai-model-2.md, including the actual model name/version if visible.
+
 ### Evidence Access Rules
+Use the linked working branch for project files and identify the branch or commit actually inspected. Check that our mainly English research scope is distinct from Seneca policy, and that our programming examples are clearly identified as team illustrations.
 Before scoring, state explicitly what you were able to inspect (for example, whether you could watch/listen to the YouTube video or browse the GitHub files directly, or whether you only evaluated the text provided here). Do **not** guess our video runtime, audio clarity, camera presence, or commit history if you cannot access them—mark unsupported details as "Not directly verified" and ask for the transcript or file text if needed.
 
 ### Four-Category Reference Rubric (25 points each, Total /100)
