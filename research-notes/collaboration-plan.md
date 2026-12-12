@@ -13,7 +13,7 @@ Team: Wumaier Kutelike (@cedrickutluk) and Sebastian Gonzalez (@sebgonama-a11y).
 | Check source claims and social impact | Sebastian | Specific review and any corrections |
 | Prepare slides and speak on slides 1–3 | Wumaier | Slide file, revised script and real recording |
 | Review slides and speak on slides 4–6 | Sebastian | Own edits, review and real recording |
-| Rehearse the complete presentation | Both | Actual measured duration |
+| Check the combined recorded presentation | Both | Actual measured duration, 2:30–3:00 |
 | Edit video, public upload and README | Wumaier | Public watch link and final runtime |
 | Run ChatGPT evaluation | Wumaier | Exact prompt and complete response |
 | Run the Gemini evaluation | Sebastian | Exact prompt and complete response |
@@ -36,20 +36,29 @@ The following records the initial setup; current progress is below.
 - Research, script, slide outline and evaluation/reflection templates prepared for a draft PR.
 
 
-## Current progress — December 9, 2026
+## Progress recorded on December 9, 2026
 
 - Sebastian accepted the invitation, topic and task split, and selected Gemini.
 - His eight solo tasks and six shared tasks are assigned to @sebgonama-a11y.
 - Setup Issue #1 is complete.
 - He posted a detailed [review comment on PR #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954). This is a review comment, not a formal Approve review.
 - Three commits on sebastian/contributions add source/impact notes, refine his script segment and add a Gemini evaluation prompt.
-- Those commits still need a separate PR into wumaier/project-draft for review and integration.
+- At the time of that update, those commits still needed a contribution PR into wumaier/project-draft.
 - No measured rehearsal, completed recording or genuine final AI evaluation is recorded yet.
+
+## Current progress — December 12, 2026
+
+- The actual six-slide PowerPoint is committed under presentation-materials/ and linked from README.md. It includes speaker notes and source links. All six exported slides and notes were checked.
+- Contribution PR #28 was reviewed, approved and merged into wumaier/project-draft. Sebastian's three original commits and cedrickutluk's three follow-up review corrections are preserved.
+- Issues #1, #2, #3, #4, #5 and #8 are complete, with evidence recorded in each Issue.
+- Both project-specific AI prompt templates are prepared. #16 stays in progress until the real public video URL and exact prompts used in the model runs are saved.
+- Recording is the next dependency: Wumaier records slides 1–3; Sebastian records slides 4–6. Wumaier chose to record first and check the actual combined video duration afterward. A separate rehearsal session does not block recording.
+- Independent review of the actual PPTX remains under #9. The complete recording must last 2:30–3:00, including transitions and the final question (#10).
+- Final PR #27 remains a draft. No completed recording, measured final runtime or genuine AI evaluation is claimed.
 
 ## Working together
 Use a personal branch for edits, make meaningful commits, link the relevant Issue and open a pull request for the other member to review. Record decisions in GitHub Discussions. Use Related to #... while work is incomplete; use Closes #... only when the full checklist is finished. Each person should contribute from their own account.
 
 
 ## Still pending
-Contribution PR and review adjustments, the PPTX, measured rehearsal, both camera-and-voice recordings, final public video, both genuine AI evaluations, completed reflection, relevant response to another group, and submission.
-
+Independent PPTX review, both camera-and-voice recordings, measured combined runtime, final public video, both genuine AI evaluations, completed reflection, a relevant response to another group, and final review/submission.
