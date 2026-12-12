@@ -1,8 +1,8 @@
 # Video script
 
-Draft for review. Proposed speaking parts need both members' agreement.
+Recording script. The team agreed on the topic and speaking split on December 9, 2026. This script matches the PowerPoint speaker notes.
 
-Target: about 2:45. Rehearse and time the actual recording. Both speakers must appear and use their own voices. Timing labels are planning estimates.
+Target: about 2:45. You may record separate segments and check the combined recording against the required 2:30–3:00 duration. Both speakers must appear and use their own voices. Timing labels are planning estimates, not measured results.
 
 ## Slide 1 — Wumaier — 0:00–0:20
 
@@ -16,14 +16,14 @@ On November eleventh, twenty twenty-six, the Office for Students and Advance HE 
 
 The report describes useful study support, but also warns about replacing the thinking needed to learn. Here is our programming example. Asking AI to explain a loop could help. After that, the student should write a different loop alone. Copying a finished solution without understanding it could leave the same student stuck in a test or interview.
 
-### Slide 4 — Sebastian — 1:20–1:50
+## Slide 4 — Sebastian — 1:20–1:50
 
-The report also notes that AI detection tools cannot reliably prove whether a student used AI. Instead, it highlights supervised assessments as a better way to verify real learning. For a programming course, our team proposes a quick live code explanation or a small in-class modification—keeping in mind this is our own suggestion, not a Seneca policy.
+The report also notes that AI detection tools cannot reliably prove whether a student used AI. The report discusses supervised assessments as one way to check learning. For a programming course, our team proposes a quick live code explanation or a small in-class modification. This is our own suggestion, not a Seneca policy.
 
-### Slide 5 — Sebastian — 1:50–2:25
+## Slide 5 — Sebastian — 1:50–2:25
 
-We believe colleges should clearly state which AI uses are allowed for each task, while students verify AI outputs and disclose permitted help. Combining responsible AI support with independent skill checks prepares us beyond grades, since future employers expect developers to explain their logic and fix bugs on their own.
+We believe colleges should clearly state which AI uses are allowed for each task, while students verify AI outputs and disclose help when required. Combining responsible AI support with independent skill checks prepares us beyond grades, since future employers expect developers to explain their logic and fix bugs on their own.
 
-### Slide 6 — Sebastian — 2:25–2:45
+## Slide 6 — Sebastian — 2:25–2:45
 
 Ultimately, colleges need reliable evidence of what students actually understand while helping them use AI responsibly. That leads to our final discussion question: If AI is allowed in an assignment, what should a student demonstrate independently to earn the grade?
