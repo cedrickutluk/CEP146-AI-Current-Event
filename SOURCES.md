@@ -36,5 +36,6 @@ Not spoken in the short video because of the time limit.
 ## Our own examples and recommendations
 The loop example, job-interview implications, proposed short code demonstration and final discussion question are our illustrations or proposals. They are not findings measured by the report.
 
-## Visuals
-Slides use editable text and a plain background. No external photographs, screenshots or AI-generated voices are used.
+## Visuals and narration
+
+The illustrations on slides 1, 3 and 6 were generated with ChatGPT for this presentation. The [PowerPoint](presentation-materials/CEP146_AI_College_Learning.pptx) contains the slides and speaker notes. Wumaier recorded slides 1–3 and Sebastian recorded slides 4–6 with their own cameras and voices. Sebastian combined and uploaded the [final video](https://youtu.be/btIXQMsOu28).
