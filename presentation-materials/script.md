@@ -1,8 +1,8 @@
 # Video script
 
-Recording script. The team agreed on the topic and speaking split on December 9, 2026. This script matches the PowerPoint speaker notes.
+[Watch the video](https://youtu.be/btIXQMsOu28) · [PowerPoint and speaker notes](CEP146_AI_College_Learning.pptx) · [Source credits](../SOURCES.md)
 
-Target: about 2:45. You may record separate segments and check the combined recording against the required 2:30–3:00 duration. Both speakers must appear and use their own voices. Timing labels are planning estimates, not measured results.
+**Recorded presentation: 2:55** on the YouTube player. Wumaier recorded slides 1–3 (about 1:33), followed by Sebastian on slides 4–6 (about 1:22). The times beside each slide below are the original planning estimates, not chapter timestamps.
 
 ## Slide 1 — Wumaier — 0:00–0:20
 
