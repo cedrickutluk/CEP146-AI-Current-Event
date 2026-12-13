@@ -1,8 +1,8 @@
 # AI in College Learning and Assessment
 
+CEP146 · AI Current Event Project
 
-CEP146 AI Current Event Project
-
+**[Watch the presentation on YouTube (2:55)](https://youtu.be/btIXQMsOu28)** · [Download the slides](presentation-materials/CEP146_AI_College_Learning.pptx) · [Join the discussion](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26)
 
 ## Team
 | Member | Student number | GitHub |
@@ -10,70 +10,34 @@ CEP146 AI Current Event Project
 | Wumaier Kutelike | 102249265 | [cedrickutluk](https://github.com/cedrickutluk) |
 | Sebastian Gonzalez | 121186266 | [sebgonama-a11y](https://github.com/sebgonama-a11y) |
 
+Wumaier presents the report and a programming example (slides 1–3). Sebastian covers the impact on assessment, our recommendation and the discussion question (slides 4–6). Sebastian combined the recordings and published the video.
 
-## Current status
-Working draft. Sebastian accepted the invitation and confirmed the topic, responsibilities and Gemini on December 9, 2026. [Team agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25#discussioncomment-20269640).
+## What happened?
 
-Sebastian's source review, speaking refinements and Gemini prompt are integrated through [merged PR #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28), together with the follow-up review corrections. His three original commits are preserved. The final project remains in draft PR #27.
+On November 11, 2026, the Office for Students published research by Advance HE on how AI is changing learning and assessment. The researchers spoke with more than 300 students and staff, mainly in England. These conversations describe people's experiences. They do not represent all students or set policy at Seneca.
 
-Source collection, fact review, impact analysis, the agreed outline and slide preparation are complete (#1, #2, #3, #4, #5 and #8). The six-slide [PowerPoint](presentation-materials/CEP146_AI_College_Learning.pptx) includes the presenter notes and sources.
+## What does this mean for programming students?
 
-Wumaier recorded slides 1–3 (#11). The three embedded clips total 1:33 before editing. The repository contains the editable slides without raw camera footage. Sebastian is asked to review the revised deck (#9), record slides 4–6 (#12), edit the full video (#13) and publish it on YouTube (#14). Confirmation of the editing and upload handoff is pending. Check the final 2:30–3:00 runtime under #10.
-
-- [24 project Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues)
-- [Agreed topic and responsibilities](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25)
-- [Presentation discussion question](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26)
-- [Task list and owners](ISSUE_PLAN.md)
-
-
-## Topic
-A November 11, 2026 report from the Office for Students and Advance HE examines AI in higher education. Our presentation connects its findings to programming students.
-
-
-## Key findings
-- AI support and independent understanding need to be considered together.
-- A finished assignment alone may not show what a student understands.
-- Our proposal is to combine clear AI rules with short demonstrations of individual skills.
-- This event concerns England. We do not present it as Seneca policy or as a worldwide student survey.
-
-
-## Video
-**Pending: second segment, editing and public YouTube upload.**
-
-
-Public YouTube URL: to be added after recording.
-
-
-Required final duration: 2:30–3:00. Both team members must appear and speak using their real voices. The script's timing labels are estimates until the combined recording is measured.
-
+- **Learning:** Asking AI to explain a loop can help. Writing and testing a different loop without help shows whether the explanation stuck.
+- **Assessment:** A working program alone may hide a gap in understanding. An AI detector alone cannot prove who wrote it.
+- **Our recommendation:** Say which uses of AI are allowed, then ask each student to explain a line of code and change it to handle a new case in class.
 
 ## Discussion question
 **If AI is allowed in an assignment, what should a student demonstrate independently to earn the grade?**
 
-
 [Respond on GitHub](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26).
 
-
 ## Project files
-- [Sources](SOURCES.md)
-- [Research notes](research-notes/notes.md)
-- [Work plan](research-notes/collaboration-plan.md)
-- [Video script](presentation-materials/script.md)
-- [Slide outline](presentation-materials/slides.md)
-- [PowerPoint presentation](presentation-materials/CEP146_AI_College_Learning.pptx) — six editable slides with complete speaker notes and source links.
-- [Editable presentation](https://chatgpt.com/space/page_173a8fc0801c81919e1d05fdd680d517)
-- [ChatGPT evaluation prompt — video URL pending](ai-evaluation/prompt-draft.md)
-- [Gemini evaluation prompt — video URL pending](ai-evaluation/prompt-gemini.md)
-- [First AI evaluation — not run](ai-evaluation/ai-model-1.md)
-- [Second AI evaluation — not run](ai-evaluation/ai-model-2.md)
-- [Reflection — draft structure](reflection.md)
-- [Peer response — pending](peer-engagement.md)
 
+| Material | Links |
+| --- | --- |
+| Research | [Sources and credits](SOURCES.md) · [Research notes](research-notes/notes.md) |
+| Presentation | [PowerPoint with speaker notes](presentation-materials/CEP146_AI_College_Learning.pptx) · [Script](presentation-materials/script.md) · [Outline](presentation-materials/slides.md) |
+| AI evaluations | [ChatGPT](ai-evaluation/ai-model-1.md) ([prompt](ai-evaluation/prompt-draft.md)) · [Gemini](ai-evaluation/ai-model-2.md) ([prompt](ai-evaluation/prompt-gemini.md)) |
+| Reflection and participation | [Reflection](reflection.md) · [Peer engagement](peer-engagement.md) |
+| Collaboration | [Work plan](research-notes/collaboration-plan.md) · [Task list](ISSUE_PLAN.md) · [Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues?q=is%3Aissue) · [Team agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25) |
+| Pull requests | [Project #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27) · [Source and script review #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) · [Gemini evaluation #29](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29) |
 
 ## AI assistance
-ChatGPT assisted with topic research, wording, script preparation, presentation and repository preparation. Source claims were checked against the linked official pages. Final video evaluation by two different AI models has not happened.
 
-
-## Before submission
-Review both recorded segments and the combined 2:30–3:00 video, add the public video URL, run both actual AI evaluations, finish A1–A5 and B1–B4 in the reflection, and record the independent slide review and a relevant peer reply on GitHub. Keep PR #27 as a draft until the final deliverables are ready. Close Issues only when their completion evidence exists.
-
+We used ChatGPT to help research the topic, prepare the script, make slide illustrations and organize the repository. We checked the claims against the official sources. Both presenters recorded their own video and narration. The AI evaluations document what each model could access and where its feedback was limited.
