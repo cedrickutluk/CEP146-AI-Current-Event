@@ -1,11 +1,8 @@
 # Agreed work plan
 
-
 Team: Wumaier Kutelike (@cedrickutluk) and Sebastian Gonzalez (@sebgonama-a11y).
 
-
-[Sebastian confirmed this plan on December 9, 2026](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25#discussioncomment-20269640). Use the same Discussion for any agreed changes.
-
+[Sebastian confirmed this plan on December 9, 2026](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25#discussioncomment-20269640). Sebastian later took on the final edit and upload, documented in [#13](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/13) and [#14](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/14).
 
 | Work | Owner | Evidence |
 | --- | --- | --- |
@@ -14,7 +11,7 @@ Team: Wumaier Kutelike (@cedrickutluk) and Sebastian Gonzalez (@sebgonama-a11y).
 | Prepare slides and speak on slides 1–3 | Wumaier | Slide file, revised script and real recording |
 | Review slides and speak on slides 4–6 | Sebastian | Own edits, review and real recording |
 | Check the combined recorded presentation | Both | Actual measured duration, 2:30–3:00 |
-| Edit and publish video (#13, #14) | Sebastian (requested) | Public watch link and final runtime |
+| Edit and publish video (#13, #14) | Sebastian | Public watch link and final runtime |
 | Update README and verify public access | Wumaier | Working video link |
 | Run ChatGPT evaluation | Wumaier | Exact prompt and complete response |
 | Run the Gemini evaluation | Sebastian | Exact prompt and complete response |
@@ -24,42 +21,16 @@ Team: Wumaier Kutelike (@cedrickutluk) and Sebastian Gonzalez (@sebgonama-a11y).
 | Check collaboration evidence | Sebastian | Commits, PRs, reviews and Issues |
 | Final rubric check and course submission | Wumaier | Completed repository and submission receipt |
 
+## Work log
 
-## Initial setup — December 3, 2026
+**December 3–9.** Wumaier opened the [project PR](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27) from `wumaier/project-draft`, created the task list and posted [the topic and split](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25). Sebastian confirmed his responsibilities and selected Gemini. He [commented on the draft](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954) and used `sebastian/contributions` to check the [source claims](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/19093af2a89e992c19fa994fc0278701319a2bb1), revise his script and prepare the Gemini prompt.
 
-The following records the initial setup; current progress is below.
-- Public repository created and Discussions enabled.
-- Collaborator invitation sent to @sebgonama-a11y; acceptance is pending.
-- 24 real Issues created, with checklists and proposed owners.
-- Wumaier-owned and shared Issues assigned to @cedrickutluk. Sebastian-only Issues await his accepted invitation before assignment.
-- Topic and responsibility proposal posted in Discussion #25.
-- Presentation question posted in Discussion #26.
-- Research, script, slide outline and evaluation/reflection templates prepared for a draft PR.
+**December 12.** [PR #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) brought those three commits into the project branch. Wumaier [revised the slides](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/1f9ae52fbe54d3c6c338a526d2f0d3b01aa86516), kept the speaker notes and recorded slides 1–3. The three clips ran about 1:33 before editing.
 
+**December 13.** Sebastian recorded slides 4–6, combined both segments and confirmed both presenters, audio and the final question in [#13](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/13). He checked Public visibility and signed-out playback in [#14](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/14). Wumaier added the [video](https://youtu.be/btIXQMsOu28) to the [README](../README.md) and [Discussion #26](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26). The player shows 2:55.
 
-## Progress recorded on December 9, 2026
+Sebastian committed the [Gemini record](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/37d03134b60f51938eb7f7675c6c28f8a987f26b) on `sebastian/gemini-eval`. Wumaier [reviewed](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29#pullrequestreview-6322902546) and merged [PR #29](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29), saved the [ChatGPT record](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/08977f785ac2dfeeae5ef78e38440dc510fbefd0) and [compared the results](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/798c64425779f6f7de0677d6ccf58b715f2a61fe). The two reviews cover different evidence. Neither provides an overall grade.
 
-- Sebastian accepted the invitation, topic and task split, and selected Gemini.
-- His eight solo tasks and six shared tasks are assigned to @sebgonama-a11y.
-- Setup Issue #1 is complete.
-- He posted a detailed [review comment on PR #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27#issuecomment-7563033954). This is a review comment, not a formal Approve review.
-- Three commits on sebastian/contributions add source/impact notes, refine his script segment and add a Gemini evaluation prompt.
-- At the time of that update, those commits still needed a contribution PR into wumaier/project-draft.
-- No measured rehearsal, completed recording or genuine final AI evaluation is recorded yet.
+## Final review
 
-## Current progress — December 12, 2026
-
-- The actual six-slide PowerPoint is committed under presentation-materials/ and linked from README.md. It includes speaker notes and source links. All six exported slides and notes were checked.
-- Contribution PR #28 was reviewed, approved and merged into wumaier/project-draft. Sebastian's three original commits and cedrickutluk's three follow-up review corrections are preserved.
-- Issues #1, #2, #3, #4, #5 and #8 are complete, with evidence recorded in each Issue.
-- Both project-specific AI prompt templates are prepared. #16 stays in progress until the real public video URL and exact prompts used in the model runs are saved.
-Wumaier recorded slides 1–3 (#11). The three embedded clips total 1:33 before editing. The repository contains the editable slides without raw camera footage. Sebastian is asked to review the revised deck (#9), record slides 4–6 (#12), edit the full video (#13) and publish it on YouTube (#14). Confirmation of the editing and upload handoff is pending. Check the final 2:30–3:00 runtime under #10.
-- Independent review of the actual PPTX remains under #9. The complete recording must last 2:30–3:00, including transitions and the final question (#10).
-- Final PR #27 remains a draft. No completed team recording, measured final runtime or genuine AI evaluation is claimed.
-
-## Working together
-Use a personal branch for edits, make meaningful commits, link the relevant Issue and open a pull request for the other member to review. Record decisions in GitHub Discussions. Use Related to #... while work is incomplete; use Closes #... only when the full checklist is finished. Each person should contribute from their own account.
-
-
-## Still pending
-Independent PPTX review, Sebastian’s recording and final playback checks, measured combined runtime, final public video, both genuine AI evaluations, completed reflection, a relevant response to another group, and final review/submission.
+The [issue index](../ISSUE_PLAN.md) links each task. A4–A5, review of both contributors’ evidence, a reply to another team, and the final submission check remain open. Use a separate branch and a pull request back to `wumaier/project-draft` for team changes before the final merge into `main`.
