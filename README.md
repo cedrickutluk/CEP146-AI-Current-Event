@@ -18,7 +18,7 @@ Sebastian's source review, speaking refinements and Gemini prompt are integrated
 
 Source collection, fact review, impact analysis, the agreed outline and slide preparation are complete (#1, #2, #3, #4, #5 and #8). The six-slide [PowerPoint](presentation-materials/CEP146_AI_College_Learning.pptx) includes the presenter notes and sources.
 
-**Next: record the two real speaking segments.** Wumaier covers slides 1–3; Sebastian covers slides 4–6. They can be recorded separately. Check the actual combined duration under #10 before public upload. Independent review of the actual PPTX (#9), recording, real AI evaluations, final reflection, peer response and submission remain pending.
+Wumaier recorded slides 1–3 (#11). The three embedded clips total 1:33 before editing. The repository contains the editable slides without raw camera footage. Sebastian is asked to review the revised deck (#9), record slides 4–6 (#12), edit the full video (#13) and publish it on YouTube (#14). Confirmation of the editing and upload handoff is pending. Check the final 2:30–3:00 runtime under #10.
 
 - [24 project Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues)
 - [Agreed topic and responsibilities](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25)
@@ -38,7 +38,7 @@ A November 11, 2026 report from the Office for Students and Advance HE examines 
 
 
 ## Video
-**Pending: recording and public YouTube upload.**
+**Pending: second segment, editing and public YouTube upload.**
 
 
 Public YouTube URL: to be added after recording.

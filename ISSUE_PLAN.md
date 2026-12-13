@@ -19,10 +19,10 @@
 | [#8](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/8) | Prepare the presentation slides and source credits | Wumaier | Done |
 | [#9](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/9) | Review the slides and final discussion question | Sebastian | Open |
 | [#10](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/10) | Check the combined video duration (2:30–3:00) | Both | Open |
-| [#11](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/11) | Record Wumaier's video segment | Wumaier | Open |
+| [#11](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/11) | Record Wumaier's video segment | Wumaier | Recorded, pending playback check |
 | [#12](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/12) | Record Sebastian's video segment | Sebastian | Open |
-| [#13](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/13) | Edit and check the complete presentation video | Wumaier | Open |
-| [#14](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/14) | Upload the video publicly and verify access | Wumaier | Open |
+| [#13](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/13) | Edit and check the complete presentation video | Sebastian (requested) | Open |
+| [#14](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/14) | Upload the video publicly and verify access | Sebastian (requested) | Open |
 | [#15](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/15) | Complete the README and repository navigation | Wumaier | Open |
 | [#16](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/16) | Adapt and finalize the AI evaluation prompts | Both | In progress |
 | [#17](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/17) | Run and save the ChatGPT evaluation | Wumaier | Open |
@@ -50,6 +50,6 @@ A: Content and Presentation. B: GitHub Collaboration. C: AI Evaluation Setup. D:
 ## Current progress and next dependencies
 PR #28 is merged into wumaier/project-draft, preserving Sebastian's three original commits plus the follow-up review corrections. The actual six-slide PPTX and speaker notes are committed and linked from the README.
 
-Next, Wumaier records slides 1–3 (#11) and Sebastian records slides 4–6 (#12). Sebastian checks the actual PPTX under #9. Measure the combined recording under #10; a separate rehearsal session is not a prerequisite to recording.
+Wumaier recorded slides 1–3 (#11). The three embedded clips total 1:33 before editing. The repository contains the editable slides without raw camera footage. Sebastian is asked to review the revised deck (#9), record slides 4–6 (#12), edit the full video (#13) and publish it on YouTube (#14). Confirmation of the editing and upload handoff is pending. Check the final 2:30–3:00 runtime under #10.
 
 After the public video is available (#14), finalize the actual prompt links (#16), run ChatGPT (#17) and Gemini (#18), finish the evidence-based reflection (#19–#21), respond to another group (#23), and complete the final check and submission (#24). PR #27 remains a draft until these final deliverables are ready.
