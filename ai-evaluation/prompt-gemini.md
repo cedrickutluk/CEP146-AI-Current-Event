@@ -6,7 +6,7 @@ Please review our finished project using the links and the four-category AI refe
 
 - **GitHub Repository:** https://github.com/cedrickutluk/CEP146-AI-Current-Event
 - **Working branch:** https://github.com/cedrickutluk/CEP146-AI-Current-Event/tree/wumaier/project-draft
-- **Public YouTube Video:** 
+- **Public YouTube Video:** https://youtu.be/btIXQMsOu28?si=0zmmhj1XdMS2EnuG
 
 Preparation status: add the actual public video URL before running. Use the same project snapshot and video as ChatGPT. Save the exact full prompt and complete unedited Gemini response in ai-model-2.md, including the actual model name/version if visible.
 
