@@ -1,8 +1,6 @@
-# Adapted evaluation prompt for ChatGPT
+# ChatGPT evaluation prompt
 
-Preparation status: the project-specific wording and rubric are ready. Add the actual public video URL before running. Save the exact full prompt actually sent and the complete unedited response in ai-model-1.md.
-
-Selected models: ChatGPT for Wumaier and Gemini for Sebastian. Record the actual model name/version if visible. Use the same project snapshot and video for both evaluations.
+[Full response and review date](ai-model-1.md)
 
 ---
 
@@ -10,7 +8,7 @@ We are Wumaier Kutelike and Sebastian Gonzalez. Our short CEP146 presentation fo
 
 GitHub repository: https://github.com/cedrickutluk/CEP146-AI-Current-Event
 Project files on our working branch: https://github.com/cedrickutluk/CEP146-AI-Current-Event/tree/wumaier/project-draft
-Public YouTube video: REPLACE_WITH_ACTUAL_PUBLIC_VIDEO_URL
+Public YouTube video: https://youtu.be/btIXQMsOu28
 
 First state exactly what you could access. If you cannot play the video or inspect GitHub history, say so. Do not guess our runtime, voice quality, face visibility, teamwork or commits. Ask for the transcript, video file, screenshots or other evidence you need. Mark unsupported criteria as not assessed.
 
