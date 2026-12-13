@@ -1,53 +1,15 @@
 # Slide outline
 
-Editable deck: https://chatgpt.com/space/page_173a8fc0801c81919e1d05fdd680d517
-Export it as PPTX and commit that file to this folder. This outline is also available if you prefer to make your own slides.
+[Six-slide PowerPoint with notes](CEP146_AI_College_Learning.pptx) · [Script](script.md) · [Video](https://youtu.be/btIXQMsOu28) · [Sources and credits](../SOURCES.md)
 
-## Slide 1 — AI in college learning
-A November 2026 report on studying and assessment
+## Wumaier · Slides 1–3
 
-- Wumaier Kutelike and Sebastian Gonzalez
-- CEP146
+1. **AI in college learning and assessment.** A student hands in a working program but cannot explain one function. What does the result prove?
+2. **AI in higher education in England.** The November 11, 2026 OfS and Advance HE report draws on conversations with over 300 students and staff. Its focus is mainly England (S1–S2).
+3. **Could you write a different loop?** In our example, the student asks AI to explain one loop, then writes and tests another independently. Copying an answer would skip that practice.
 
-Source: Illustrative example created for this presentation.
+## Sebastian · Slides 4–6
 
-## Slide 2 — The November 2026 event
-Office for Students and Advance HE
-
-- Report published on November 11, 2026
-- Conversations with over 300 students and staff
-- Main focus: learning, assessment and AI skills
-
-Source: Office for Students and Advance HE, Making AI work for students, November 11, 2026. https://www.officeforstudents.org.uk/publications/making-ai-work-for-students-reflections-on-institutional-practice/
-
-## Slide 3 — How students use AI matters
-A programming example
-
-- Helpful: ask for an explanation, then solve a new problem
-- Risky: submit generated code you cannot explain
-
-Source: Office for Students, Universities should help students develop AI skills while protecting confidence in degrees, November 11, 2026. https://www.officeforstudents.org.uk/news-blog-and-events/press-and-media/universities-should-help-students-develop-ai-skills-while-protecting-confidence-in-degrees/ Programming example is our illustration.
-
-## Slide 4 — Assessment needs reliable evidence
-What can the student explain and do?
-
-- The report questions reliance on AI detectors
-- Supervised work can help demonstrate skills
-- These findings do not establish Seneca policy
-
-Source: Office for Students and Advance HE, Making AI work for students, assessment section, November 11, 2026. https://www.officeforstudents.org.uk/publications/making-ai-work-for-students-reflections-on-institutional-practice/
-
-## Slide 5 — Our recommendation
-Teach AI skills and check individual understanding
-
-- Explain which AI uses each assignment allows
-- Ask students to verify and disclose permitted help
-- Keep opportunities to demonstrate skills independently
-
-Source: Team recommendation informed by Office for Students, Next steps on AI, November 11, 2026. https://www.officeforstudents.org.uk/for-providers/quality-and-standards/artificial-intelligence-in-higher-education/next-steps-on-ai/
-
-## Slide 6 — Discussion question
-
-- If AI is allowed in an assignment, what should a student demonstrate independently to earn the grade?
-
-Source: Team discussion question. References and research limits are in SOURCES.md.
+4. **Assessment.** AI detectors alone do not prove use. The report discusses supervised tasks (S2). We suggest asking students to explain a function or change a few lines in class.
+5. **What should students show?** Instructors can set clear rules. Students can check the output, disclose assistance where required and demonstrate that they can fix a bug. This is our proposal, informed by S3.
+6. **Discussion.** [If AI is allowed in an assignment, what should a student demonstrate independently to earn the grade?](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26)
