@@ -31,6 +31,8 @@ Team: Wumaier Kutelike (@cedrickutluk) and Sebastian Gonzalez (@sebgonama-a11y).
 
 Sebastian committed the [Gemini record](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/37d03134b60f51938eb7f7675c6c28f8a987f26b) on `sebastian/gemini-eval`. Wumaier [reviewed](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29#pullrequestreview-6322902546) and merged [PR #29](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29), saved the [ChatGPT record](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/08977f785ac2dfeeae5ef78e38440dc510fbefd0) and [compared the results](https://github.com/cedrickutluk/CEP146-AI-Current-Event/commit/798c64425779f6f7de0677d6ccf58b715f2a61fe). The two reviews cover different evidence. Neither provides an overall grade.
 
+**December 14.** Wumaier [replied to the other team’s question](https://github.com/linzilan2010/cep146-ai-current-event-project/discussions/24#discussioncomment-20404803) about the skills developers need as AI takes on more coding tasks. The [peer record](../peer-engagement.md) includes the comment and two test cases from their C example. [Issue #23](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/23) is complete.
+
 ## Final review
 
-The [issue index](../ISSUE_PLAN.md) links each task. A4–A5, review of both contributors’ evidence, a reply to another team, and the final submission check remain open. Use a separate branch and a pull request back to `wumaier/project-draft` for team changes before the final merge into `main`.
+The [issue index](../ISSUE_PLAN.md) links each task. A4–A5, review of both contributors’ evidence and the final submission check remain open. Use a separate branch and a pull request back to `wumaier/project-draft` for team changes before the final merge into `main`.
