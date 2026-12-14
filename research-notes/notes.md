@@ -16,19 +16,17 @@ Programming students may use AI to explain unfamiliar code. They still need to u
 - S4 shows a recent government follow-up.
 - Our suggested code explanation activity is a proposal, not something the report proved works best.
 
-## Verification decisions
-We checked the source dates and the geographic scope.
-We distinguished the report from a new law.
-We identified our programming examples as illustrations.
-We did not invent percentages for how many students cheat.
+## What we checked
 
-## Research limitation
-Most sources belong to the same event and are not independent replications. We checked official announcements, not raw interview transcripts. The presentation makes a narrow claim about a recent report and offers our own response.
+November 11 was the publication date, not the date of the interviews. The report draws on conversations with over 300 students and staff, mainly at institutions in England. It does not tell us what percentage of students use AI to cheat. The report is not a new law or a change to Seneca’s rules.
 
-## Actual AI assistance during preparation
-ChatGPT helped choose the topic, find the source pages and prepare the script and slides.
-Specific correction during preparation: the report's release date and the research period are different. The report appeared in November, while the research took place earlier. We kept the release date separate from data collection.
-Do not report that AI made this error unless it actually did. This was a verification step, not an observed hallucination.
+## Limits of the research
+
+The announcement, report summary and next steps all cover the same research. They are not three separate studies. We read the official pages and executive summary, not the raw interview transcripts. The loop example and the proposed in-class code change are our own ways of applying the findings.
+
+## How we used AI
+
+ChatGPT helped us choose the topic, locate the official sources and prepare the script and slides. We checked the dates and the scope of the research against the [source list](../SOURCES.md) before using them in the presentation.
 
 ## Independent Verification & Social Impact Review (Sebastian Gonzalez)
 - **Fact & Scope Check (#3):** Independently verified the November 11, 2026 OfS/Advance HE publication date, the qualitative scope (conversations with over 300 students and staff, mainly concerning higher education institutions in England), and the November 30, 2026 UK Parliament follow-up (HL5412). Confirmed the presentation treats these sources as institutional evidence rather than legislation, an AI ban, or Seneca policy.
