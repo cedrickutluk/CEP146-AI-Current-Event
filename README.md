@@ -36,8 +36,8 @@ On November 11, 2026, the Office for Students published research by Advance HE o
 | AI evaluations | [ChatGPT](ai-evaluation/ai-model-1.md) ([prompt](ai-evaluation/prompt-draft.md)) · [Gemini](ai-evaluation/ai-model-2.md) ([prompt](ai-evaluation/prompt-gemini.md)) |
 | Reflection and participation | [Reflection](reflection.md) · [Peer engagement](peer-engagement.md) |
 | Collaboration | [Work plan](research-notes/collaboration-plan.md) · [Task list](ISSUE_PLAN.md) · [Issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues?q=is%3Aissue) · [Team agreement](https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/25) |
-| Pull requests | [Project #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27) · [Source and script review #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) · [Gemini evaluation #29](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29) |
+| Pull requests | [Project #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27) · [Source and script review #28](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/28) · [Gemini evaluation #29](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/29) · [Reflection #30](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/30) |
 
 ## AI assistance
 
-We used ChatGPT to help research the topic, prepare the script, make slide illustrations and organize the repository. We checked the claims against the official sources. Both presenters recorded their own video and narration. The AI evaluations document what each model could access and where its feedback was limited.
+ChatGPT helped us find sources, draft the script, make slide illustrations and organize the repository. It also helped with wording in the reflection and our reply to another group. We checked the claims against the official sources and recorded our own video and narration. The ChatGPT and Gemini evaluations explain which materials each tool could check.
