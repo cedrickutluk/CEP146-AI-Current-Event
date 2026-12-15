@@ -1,6 +1,6 @@
 # Project issues
 
-**December 14, 2026:** 21 of 24 tasks completed. See [open issues](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues) for live status and [the work plan](research-notes/collaboration-plan.md) for evidence from both contributors.
+We finished 23 project tasks before hand-in. See the [work log](research-notes/collaboration-plan.md) for each contributor’s work and [#24](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/24) for the submission status.
 
 | Issue | Task | Owner | State |
 | --- | --- | --- | --- |
@@ -23,18 +23,17 @@
 | [#17](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/17) | Run and save the ChatGPT evaluation | Wumaier | Done |
 | [#18](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/18) | Run and save the second AI model evaluation | Sebastian | Done |
 | [#19](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/19) | Compare AI results in reflection sections A1 to A3 | Wumaier | Done |
-| [#20](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/20) | Explain our judgment in reflection sections A4 and A5 | Sebastian | Open |
+| [#20](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/20) | Explain our judgment in reflection sections A4 and A5 | Sebastian | Done |
 | [#21](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/21) | Complete the AI research reflection B1 to B4 | Both | Done |
-| [#22](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/22) | Review GitHub collaboration evidence | Sebastian | Open |
+| [#22](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/22) | Review GitHub collaboration evidence | Sebastian | Done |
 | [#23](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/23) | Respond to another group's discussion question | Both | Done |
-| [#24](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/24) | Perform the final rubric check and submit the repository | Wumaier | Open |
+| [#24](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/24) | Perform the final rubric check and submit the repository | Wumaier | [Track submission](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/24) |
 
 [Peer reply posted by Wumaier](https://github.com/linzilan2010/cep146-ai-current-event-project/discussions/24#discussioncomment-20404803) · [Record and test comparison](peer-engagement.md)
 
-## Handoff
+## Final review
 
-1. **Sebastian:** Complete A4–A5 in [reflection.md](reflection.md) and review the GitHub evidence (#20, #22). Branch from the latest `wumaier/project-draft` and target it with the contribution PR.
-2. **Wumaier:** Check the final files, merge [PR #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27) after review, verify the default branch and submit the repository URL to the course portal (#24). Record confirmation only after submission.
+Sebastian completed [the reflection](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/30) and [checked the collaboration history](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/22#issuecomment-7718336452). Wumaier reviewed the changes and checked the [combined project](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27). The course portal takes the [repository URL](https://github.com/cedrickutluk/CEP146-AI-Current-Event).
 
 ## Rubric
 
