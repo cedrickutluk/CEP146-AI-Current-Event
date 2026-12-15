@@ -35,4 +35,6 @@ Sebastian committed the [Gemini record](https://github.com/cedrickutluk/CEP146-A
 
 ## Final review
 
-The [issue index](../ISSUE_PLAN.md) links each task. A4–A5, review of both contributors’ evidence and the final submission check remain open. Use a separate branch and a pull request back to `wumaier/project-draft` for team changes before the final merge into `main`.
+Sebastian added A4–A5 and revised B1–B4 on `sebastian/reflection-a4-a5` in [PR #30](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/30). He recorded [the team’s judgment](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/20#issuecomment-7718327508) and [checked both contributors’ commits, branches and discussions](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/22#issuecomment-7718336452).
+
+Wumaier [approved the changes](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/30#pullrequestreview-6342035897), merged them into `wumaier/project-draft` and added the planned and actual recording times to the [reflection](../reflection.md). [PR #27](https://github.com/cedrickutluk/CEP146-AI-Current-Event/pull/27) brings the team’s work into `main`. The [issue index](../ISSUE_PLAN.md) links each task, with the course submission tracked in [#24](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/24).
