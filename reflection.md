@@ -22,28 +22,26 @@ Gemini was more useful for the video because it pointed to the final question at
 
 ### A4. Do You Agree With the AI's Grade?
 
-The 21/25 for content falls within both reviews. One point to weigh is that Gemini saw only one presenter in the frames it sampled, while the editor checked both parts. [Team judgment: #20](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/20).
+Overall, both AI evaluations are fair and realistic given what each model could actually access, though neither gave a complete final total because of access and timing limits. Gemini's 21/25 on Content & Presentation is reasonable and grounded in what it directly watched and heard in our 2:56 YouTube video (`https://youtu.be/btIXQMsOu28`), including its observation that only one speaker appears in the picture-in-picture overlay during inspected frames even though both names are introduced at `[00:00:01]` and both speaking parts were combined, as well as the pacing sitting near the 3:00 ceiling. ChatGPT's score ranges (21–24/25 for Content & Presentation, 21–23/25 for GitHub Collaboration, and 18–21/25 for AI Evaluation Setup, with Reflection Quality unassessed and no overall total) are also fair as provisional feedback from snapshot `d6d9410`, since `ai-model-1.md` was still a template at that moment, the peer discussion reply (#23) was still pending, and ChatGPT could not play back the video to verify spoken delivery or both speakers directly. What stood out most was how complementary their blind spots were: Gemini inspected the video playback but was blocked from browsing GitHub URLs, while ChatGPT inspected the repository and commit history (`d6d9410`) but could not play the video.
 
 ### A5. What Would You Do Differently?
 
-Giving each model the same files would make the comparison easier. The player shows 2:55 and Gemini reports 2:56. Both fit the time limit, so there is room to discuss whether trimming would actually improve the ending. [Team decision: #20](https://github.com/cedrickutluk/CEP146-AI-Current-Event/issues/20).
+If we redid the project, we would upload the public YouTube video and complete the peer discussion reply earlier so both AI models could evaluate a more finished repository snapshot, and we would make sure both speakers' visual presence and transition around 1:33 are unmistakably clear in the final video edit. One suggestion we would **not** follow is cutting the video shorter just to stay farther below 3:00 if doing so would rush the explanation or trim our closing discussion question: at 2:55–2:56, the video already fits inside the required 2:30–3:00 window and covers the report context, programming examples, recommendations, and discussion question clearly.
 
-## Part B — AI Research Assistance Reflection
+### Part B — AI Research Assistance Reflection
 
 ### B1. How You Used AI During Research
 
-We used ChatGPT to find a recent AI topic, locate the Office for Students report and put the main points into simple English. We also used it to plan six slides and split the script. We used Gemini later to review the presentation.
+During preparation, we used AI tools (ChatGPT to help find official source pages on the November 11, 2026 Office for Students and Advance HE report, organize our six-slide outline and two-person script, refine wording, and run the first evaluation; and Google Gemini to run our second independent model evaluation). We kept all source claims anchored to the official OfS/Advance HE and UK Parliament (HL5412) pages rather than relying on AI alone.
 
 ### B2. What Worked Well
 
-We needed a way to explain the report to programming students. The most useful example was asking AI to explain a loop and then trying to write a different one alone. We used it on slide 3 because a classmate can try it right away. We kept it separate from what the researchers actually found.
+Using AI to structure a clear, beginner-friendly programming script and slide outline worked well because it helped us translate an institutional higher-education report into concrete examples that first-year programming students can relate to—such as explaining a function or writing a separate loop on your own rather than blindly copying generated code—while separating our own proposals from official rules and Seneca policy.
 
 ### B3. What Did Not Work Well
 
-The first slide preview was too small to check the text. We changed the design and checked the individual slides. The timing in the script was also just an estimate. It allowed 1:20 for the first three slides, but the recording took about 1:33. We checked the combined video instead of adding up the planned times.
-
-We also checked the [publication and summary](SOURCES.md) ourselves. November 11 was the release date, not the date of all the interviews. The report focused mainly on England, so we could not use it to claim that Seneca had changed its rules.
+AI outputs required careful human verification and could not replace direct checks. Estimated script timings could not replace measuring the actual combined video (2:55–2:56), small slide previews were not enough to verify readability without checking the actual PowerPoint deck, and neither AI could inspect every deliverable on its own—Gemini could not browse the GitHub repository URLs directly, while ChatGPT could not play back the YouTube video or perform a blind review since it had been used during preparation. We addressed this by cross-checking claims against the primary sources, measuring the real video runtime, and recording each model's access limits transparently.
 
 ### B4. Overall Reflection
 
-AI helped us get from a long report to a short example. We still had to decide what the source supported and what was our own idea. Next time we would keep a source beside each claim from the start and give both models the same copy of the video and files. A model can miss work just because it cannot open a link.
+Using AI changed our workflow by speeding up early drafting and structure while making independent verification and clear task ownership essential—splitting source/fact checking, slide review, recording, and separate model evaluations across our two GitHub accounts. Next time, we would complete the peer discussion reply and public video upload earlier before running AI evaluations and ensure clearer dual-speaker visual framing during editing. The most important lesson from this experience is that AI is a useful drafting and feedback assistant, not an automatic authority: we still need to verify facts, check real evidence, and critically evaluate what each model can and cannot inspect.
